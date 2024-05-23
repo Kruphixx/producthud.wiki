@@ -1,4 +1,4 @@
-# Welcome to the producthud wiki!
+# Welcome to the ProductHUD wiki!
 
 ![producthud-git-banner](https://github.com/Kruphixx/producthud/assets/50501742/6668e2fe-ebdb-473c-b9d2-2e8c38f6b08e)
 
