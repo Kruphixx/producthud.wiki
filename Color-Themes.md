@@ -21,7 +21,7 @@ Themes to add:
 
 ## Modifying the theme / Making your own theme
 
-1. Navigate to `producthud-master\customizations\color\themes` and pick a folder for whatever theme you're using
+1. Navigate to `producthud-master\customizations\color_themes` and pick a folder for whatever theme you're using
 1. Navigate to the `scheme` folder in the folder of the theme
 1. You will see three files - `borders.res`, `colors.res` and `colors_sourcescheme.res`
    * **borders.res** - Controls "borders", aka backgrounds for various elements, such as item panels or tooltips
