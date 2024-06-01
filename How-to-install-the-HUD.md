@@ -8,9 +8,9 @@
 
 ![browse](https://github.com/Kruphixx/producthud/assets/50501742/abc69ee6-bfe2-4d1a-af1b-3f2cc927b943)
 
-3. **Open the "tf" folder.**
-4. **Open the "custom" folder. If you don't have one, create one.**
-5. **Inside the zip file you downloaded, there will be a folder called "product-master". Drag and drop that into the "custom" folder.**
+3. **Open the `tf` folder.**
+4. **Open the `custom` folder. If you don't have one, create one.**
+5. **Inside the zip file you downloaded, there will be a folder called `producthud-master`. Drag and drop that into the `custom` folder.**
 
 ## Final result should look like this to ensure the HUD works correctly:
 
