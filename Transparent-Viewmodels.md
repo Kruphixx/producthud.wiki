@@ -4,7 +4,8 @@
 
 ## Enabling transparent viewmodels
 
-Navigate to producthud-master\customizations\transparent_viewmodels.res Uncomment the "#base" line (remove // before it). Final result should look like the image below
+1. Navigate to `producthud-master\customizations\transparent_viewmodels.res`.
+1. Uncomment the "#base" line (remove // before it). Final result should look like the image below:
 
 ![Screenshot 2024-05-24 002209](https://github.com/Kruphixx/producthud/assets/50501742/1377f0cd-229b-4e06-a252-38c9e1763982)
 
