@@ -4,5 +4,5 @@ Streamer mode hides all the information that could be used to track the server y
 
 ## Enabling Streamer Mode
 
-Navigate to `producthud-master/customizations`.
-Look for `streamer_mode` folder, then change its name to `streamermode`. All you have to do is remove the underscore, basically. 
+1. Navigate to `producthud-master/customizations`.
+1. Look for `streamer_mode` folder, then change its name to `streamermode`. All you have to do is remove the underscore, basically. 
