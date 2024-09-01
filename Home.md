@@ -1,6 +1,6 @@
 # Welcome to the ProductHUD wiki!
 
-![producthud-banner-small](https://github.com/user-attachments/assets/b562359c-3241-48eb-9c41-cf5e6b2f3684)
+![product-banner-new_small](https://github.com/user-attachments/assets/7d96264e-9684-4d1b-9891-069e96731efe)
 
 ## Getting started
 
