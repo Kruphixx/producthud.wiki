@@ -4,20 +4,11 @@ Available themes:
 
 * Default
 * Dark
+* Green
+* Purple
 * Custom
 
-Themes to add:
-
-* Green
-* Pink
-* Purple
-
-## Changing the theme
-
-1. Navigate to `producthud-master\customizations\color_theme.res`
-1. Uncomment the lines (remove the // before them) for the theme that you want. For example, below is an image of how it would look if you wanted to select **Dark theme**
-
-![Screenshot 2024-05-24 001617](https://github.com/Kruphixx/producthud/assets/50501742/691dee65-c6d0-4058-821f-610750a74701)
+The color theme can be changed from within the game, via the Customizations menu.
 
 ## Modifying the theme / Making your own theme
 
