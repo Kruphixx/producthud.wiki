@@ -12,17 +12,31 @@ The color theme can be changed from within the game, via the Customizations menu
 
 ## Modifying the theme / Making your own theme
 
-First, here are two images explaining exactly what each color controls:
+### Color explanations for custom/colors.res (general HUD colors)
 
-![mainscheme](https://github.com/Kruphixx/producthud/assets/50501742/f1c212ec-7baa-4e20-827e-f816ca62ada8)
+* PrimaryBG - Controls the color of buttons, main menu top bar and certain backgrounds (e.g rank panel, matchmaking menus)
+* SecondaryBG - Controls the color of the main menu background and main background in some other panels (e.g class loadout, store)
+* AccentBG - Controls the color of hovered over buttons as well as the XP bar
+* DarkPrimaryBG - Controls the color of some more miscellaneous panels (e.g advanced options, voting panel, MVM upgrade menu)
 
-![sourcescheme](https://github.com/Kruphixx/producthud/assets/50501742/08c0b447-83cf-4633-a98a-82672a122f24)
+### Color explanations for custom/colors_sourcescheme.res (source/VGUI colors (e.g options menu, server browser)
 
-1. Navigate to `producthud-master\customizations\color_themes` and pick a folder for whatever theme you're using
-1. Navigate to the `scheme` folder in the folder of the theme
+* PrimaryBG - Controls the color of window frames and backgrounds
+* SecondaryBG - Controls the color of buttons, text fields and background for the servers in the server browser
+* AccentBG - Controls the color of hovered over buttons
+
+
+***
+
+
+### Adding the colors for your custom theme
+
+Before starting, I heavily recommend that you use [Visual Studio Code](https://code.visualstudio.com/) with the [VSCode VDF](https://marketplace.visualstudio.com/items?itemName=pfwobcke.vscode-vdf) extension. That way you will also actually be able to see the colors for the theme, instead of just a bunch of numbers.
+
+1. Navigate to `producthud\customizations\color_themes\custom`
 1. You will see three files - `borders.res`, `colors.res` and `colors_sourcescheme.res`
    * **borders.res** - Controls "borders", aka backgrounds for various elements, such as item panels or tooltips
    * **colors.res** - Controls main colors of the HUD and text colors
    * **colors_sourcescheme.res** - Controls colors of the default VGUI menus and text, such as Settings or Developer Console
-4. Have fun! Everything is explained in each file. Note that you will need to restart the game for any changes to take effect.
+4. Have fun! Everything
 
