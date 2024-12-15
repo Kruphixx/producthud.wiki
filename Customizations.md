@@ -1,3 +1,5 @@
+## Customizations
+
 All customizations can be viewed and enabled from the in-game Customizations menu.
 
 Available customizations:
